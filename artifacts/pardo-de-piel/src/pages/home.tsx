@@ -20,6 +20,12 @@ const PNG_SERVICES = new Set([
 const getServiceImage = (id: string) =>
   `/images/services/${id}.${PNG_SERVICES.has(id) ? "png" : "jpg"}`;
 
+// WhatsApp contact details
+const WHATSAPP_NUMBER = "528180883683";
+const WHATSAPP_DEFAULT_MSG = "Hola, me interesa agendar una cita en Pardo de Piel";
+const buildWhatsAppLink = (msg: string = WHATSAPP_DEFAULT_MSG) =>
+  `https://wa.me/${WHATSAPP_NUMBER}?text=${encodeURIComponent(msg)}`;
+
 const staggerContainer = {
   hidden: { opacity: 0 },
   visible: {
@@ -96,10 +102,13 @@ export default function Home() {
 
           <div className="w-1/3 flex justify-end">
             <Button 
+              asChild
               variant="outline" 
               className="hidden md:inline-flex border-secondary/30 text-secondary hover:bg-secondary hover:text-white rounded-none tracking-widest text-xs uppercase px-6"
             >
-              Agenda tu cita
+              <a href={buildWhatsAppLink()} target="_blank" rel="noopener noreferrer">
+                Agenda tu cita
+              </a>
             </Button>
           </div>
         </div>
@@ -125,9 +134,12 @@ export default function Home() {
                 </button>
               ))}
               <Button 
+                asChild
                 className="mt-8 bg-secondary text-white hover:bg-primary rounded-none tracking-widest text-sm uppercase px-8 py-6 w-full max-w-xs"
               >
-                Agenda tu cita
+                <a href={buildWhatsAppLink()} target="_blank" rel="noopener noreferrer">
+                  Agenda tu cita
+                </a>
               </Button>
             </div>
           </motion.div>
@@ -403,10 +415,13 @@ export default function Home() {
           
           <div className="pt-8">
             <Button 
+              asChild
               variant="outline"
               className="border-secondary/50 text-secondary hover:bg-secondary hover:text-white rounded-none tracking-widest text-xs uppercase px-8 py-6 h-auto"
             >
-              Agenda tu cita · Citas personalizadas
+              <a href={buildWhatsAppLink()} target="_blank" rel="noopener noreferrer">
+                Agenda tu cita · Citas personalizadas
+              </a>
             </Button>
           </div>
           
@@ -415,6 +430,32 @@ export default function Home() {
           </div>
         </div>
       </footer>
+
+      {/* FLOATING WHATSAPP BUTTON */}
+      <motion.a
+        href={buildWhatsAppLink()}
+        target="_blank"
+        rel="noopener noreferrer"
+        aria-label="Contactar por WhatsApp"
+        initial={{ opacity: 0, scale: 0.6, y: 20 }}
+        animate={{ opacity: 1, scale: 1, y: 0 }}
+        transition={{ delay: 0.4, duration: 0.5, ease: [0.22, 1, 0.36, 1] }}
+        whileHover={{ scale: 1.06 }}
+        whileTap={{ scale: 0.96 }}
+        className="fixed bottom-6 right-6 md:bottom-8 md:right-8 z-50 group flex items-center gap-3"
+      >
+        <span className="hidden md:inline-block bg-primary text-primary-foreground text-[11px] tracking-widest uppercase font-medium px-4 py-2 rounded-full shadow-xl opacity-0 group-hover:opacity-100 transition-opacity duration-300 whitespace-nowrap">
+          Agenda tu cita
+        </span>
+        <span className="relative flex items-center justify-center">
+          <span className="absolute inset-0 rounded-full bg-[#25D366] opacity-60 animate-ping"></span>
+          <span className="relative flex items-center justify-center w-14 h-14 md:w-16 md:h-16 rounded-full bg-[#25D366] shadow-2xl ring-4 ring-white/40 hover:bg-[#1ebe5a] transition-colors">
+            <svg viewBox="0 0 32 32" className="w-7 h-7 md:w-8 md:h-8 fill-white" aria-hidden="true">
+              <path d="M19.11 17.205c-.372 0-1.088 1.39-1.518 1.39a.63.63 0 0 1-.315-.1c-.802-.402-1.504-.817-2.163-1.447-.545-.516-1.146-1.29-1.46-1.963a.426.426 0 0 1-.073-.215c0-.33.99-.945.99-1.49 0-.143-.73-2.09-.832-2.335-.143-.372-.214-.487-.6-.487-.187 0-.36-.043-.53-.043-.302 0-.53.115-.746.315-.688.645-1.032 1.318-1.06 2.264v.114c-.015.99.472 1.977 1.017 2.78 1.23 1.82 2.506 3.41 4.554 4.34.616.287 2.035.888 2.722.888.817 0 2.15-.515 2.42-1.39.114-.345.114-.73.07-1.087-.114-.244-.286-.358-.53-.474-.456-.172-.844-.43-1.346-.6Zm-2.4 8.578c-2.835 0-5.628-1.245-7.578-3.31a8.05 8.05 0 0 1-.71-.83c-1.17-1.612-1.794-3.595-1.79-5.61 0-5.555 4.526-10.07 10.082-10.07 5.556 0 10.082 4.515 10.082 10.07 0 5.555-4.526 10.07-10.082 10.07h-.004v-.32Zm0-21.785c-6.49 0-11.78 5.244-11.78 11.728-.005 2.34.677 4.628 1.965 6.59L4.74 28l5.81-1.61a11.7 11.7 0 0 0 6.16 1.762h.004c6.49 0 11.794-5.243 11.794-11.728 0-3.124-1.218-6.06-3.43-8.27a11.7 11.7 0 0 0-8.36-3.456h-.01Z"></path>
+            </svg>
+          </span>
+        </span>
+      </motion.a>
     </div>
   );
 }
