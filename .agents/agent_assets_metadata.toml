@@ -1,5 +1,4 @@
 uploads = []
-outputs = []
 
 [[generated]]
 id = "sGehxk-B04SikMwBebKP5"
@@ -30,3 +29,189 @@ id = "l2Vn907aujZyKWynXpWkc"
 uri = "file://artifacts/pardo-de-piel/public/images/category-alta-especialidad.png"
 type = "image"
 title = "generated_image"
+
+[[generated]]
+id = "pTki4yr-Wmvlt-Vgy9zba"
+uri = "file://artifacts/pardo-de-piel/public/images/services/higiene-facial-esencial.png"
+type = "image"
+title = "generated_image"
+
+[[generated]]
+id = "D2vKOiKjosaF5v-JGrG1X"
+uri = "file://artifacts/pardo-de-piel/public/images/services/limpieza-facial-plus.png"
+type = "image"
+title = "generated_image"
+
+[[generated]]
+id = "iUvPvXFPY5zS8BXg9Q-iZ"
+uri = "file://artifacts/pardo-de-piel/public/images/services/microdermoabrasion.png"
+type = "image"
+title = "generated_image"
+
+[[generated]]
+id = "yGRNz_GH_UeoyigtaadzJ"
+uri = "file://artifacts/pardo-de-piel/public/images/services/facial-glow.png"
+type = "image"
+title = "generated_image"
+
+[[generated]]
+id = "zs2JQse2tTTXdvTZfE-l_"
+uri = "file://artifacts/pardo-de-piel/public/images/services/facial-control-acne.png"
+type = "image"
+title = "generated_image"
+
+[[generated]]
+id = "09lP_lRkxvSomppMBYmNV"
+uri = "file://artifacts/pardo-de-piel/public/images/services/facial-despigmentante.png"
+type = "image"
+title = "generated_image"
+
+[[generated]]
+id = "uiQFkTMSOBHK9Wvt7TXPD"
+uri = "file://artifacts/pardo-de-piel/public/images/services/facial-sensitive.png"
+type = "image"
+title = "generated_image"
+
+[[generated]]
+id = "VFNJeEmDJc2v6NKevLINN"
+uri = "file://artifacts/pardo-de-piel/public/images/services/facial-anti-age.png"
+type = "image"
+title = "generated_image"
+
+[[generated]]
+id = "9ZxtG6VYor0TyHA2qHELQ"
+uri = "file://artifacts/pardo-de-piel/public/images/services/facial-oxigenante.png"
+type = "image"
+title = "generated_image"
+
+[[generated]]
+id = "FRYYp_7AWKygPnQCUOj4s"
+uri = "file://artifacts/pardo-de-piel/public/images/services/hollywood-peel.png"
+type = "image"
+title = "generated_image"
+
+[[outputs]]
+id = "au1l6WzhkkarKbTKblUl3"
+uri = "file://attached_assets/stock_images/test_stock.jpg"
+type = "image"
+title = "elegant skincare serum dropper bottle on cream marble warm lighting"
+
+[[outputs]]
+id = "sUbp-1Aele3A4WDPjno6g"
+uri = "file://attached_assets/stock_images/svc_radiofrecuencia-facial.jpg"
+type = "image"
+title = "elegant facial radiofrequency device beauty treatment warm tones"
+
+[[outputs]]
+id = "gZKwc-fjem_uFCpowur4U"
+uri = "file://attached_assets/stock_images/svc_microneedling.jpg"
+type = "image"
+title = "professional microneedling dermapen device on cream marble warm lighting beauty clinic"
+
+[[outputs]]
+id = "cqOl-45gqLgsvm7fX5T5W"
+uri = "file://attached_assets/stock_images/svc_lifting-periocular.jpg"
+type = "image"
+title = "luxury eye cream skincare close up warm light"
+
+[[outputs]]
+id = "I41vSagq-I2TNq4OcNFSA"
+uri = "file://attached_assets/stock_images/svc_hydralips.jpg"
+type = "image"
+title = "elegant lip care lipstick gloss luxury cosmetics warm tones"
+
+[[outputs]]
+id = "Fmm0_xea2qPJmwIrc3SH_"
+uri = "file://attached_assets/stock_images/svc_radiofrecuencia-corporal.jpg"
+type = "image"
+title = "luxury body massage spa treatment warm towels candles"
+
+[[outputs]]
+id = "X5iR23KaXmUvP0fhIlWll"
+uri = "file://attached_assets/stock_images/svc_cavitacion.jpg"
+type = "image"
+title = "professional body contouring beauty equipment spa"
+
+[[outputs]]
+id = "8j8NsvGr3rDkgSEQYLlml"
+uri = "file://attached_assets/stock_images/svc_lipolaser.jpg"
+type = "image"
+title = "modern body laser device beauty clinic warm tones"
+
+[[outputs]]
+id = "fXVGRL5V8l-ZsRMT9Eq-s"
+uri = "file://attached_assets/stock_images/svc_vacumterapia.jpg"
+type = "image"
+title = "spa cupping vacuum therapy treatment warm aesthetic"
+
+[[outputs]]
+id = "zAj-f9AvOH1T61JAeOMeo"
+uri = "file://attached_assets/stock_images/svc_maderoterapia.jpg"
+type = "image"
+title = "wood therapy massage tools wooden cups spa wellness"
+
+[[outputs]]
+id = "ujAWocBadizsDl94uQlCe"
+uri = "file://attached_assets/stock_images/svc_microdermoabrasion-corporal.jpg"
+type = "image"
+title = "smooth glowing skin shoulder body care warm light"
+
+[[outputs]]
+id = "8g3tWBLCTdEMM-PSyEaQ1"
+uri = "file://attached_assets/stock_images/svc_tratamiento-despigmentante-corporal.jpg"
+type = "image"
+title = "luxury body skincare lotion warm cream tones"
+
+[[outputs]]
+id = "QGlnUXxwiHBY3gLul3AP1"
+uri = "file://attached_assets/stock_images/svc_limpieza-profunda-espalda.jpg"
+type = "image"
+title = "spa back treatment woman bare back massage warm towels"
+
+[[outputs]]
+id = "6JSPNhgfqja7RmNC5zGDn"
+uri = "file://attached_assets/stock_images/svc_limpieza-profunda-gluteos.jpg"
+type = "image"
+title = "elegant spa treatment body care warm cream tones"
+
+[[outputs]]
+id = "2WTWzzpkagB0d8p9FcB6o"
+uri = "file://attached_assets/stock_images/svc_ultrasonido-terapeutico.jpg"
+type = "image"
+title = "ultrasound therapy treatment device spa wellness"
+
+[[outputs]]
+id = "k36Dq1ib4IMDgaWVAo1zA"
+uri = "file://attached_assets/stock_images/svc_masaje-relajante-cuerpo-completo.jpg"
+type = "image"
+title = "luxury full body massage spa warm candles relaxation"
+
+[[outputs]]
+id = "-eLzVCmZZ-_jR9vnSRFJ1"
+uri = "file://attached_assets/stock_images/svc_piernas-cansadas.jpg"
+type = "image"
+title = "leg massage spa woman legs warm towel relaxation"
+
+[[outputs]]
+id = "MWXO_Mvb1hJcvqJpYOJVK"
+uri = "file://attached_assets/stock_images/svc_masaje-relajante-espalda.jpg"
+type = "image"
+title = "back massage hands therapist warm spa golden light"
+
+[[outputs]]
+id = "djdRF5oUaHTojaIFI4w7b"
+uri = "file://attached_assets/stock_images/svc_retiro-verrugas.jpg"
+type = "image"
+title = "dermatology precision skin care professional clean clinic"
+
+[[outputs]]
+id = "M53XVZnquQB7is9l0iEMX"
+uri = "file://attached_assets/stock_images/svc_retiro-tatuajes.jpg"
+type = "image"
+title = "laser tattoo removal device modern clinic warm tones"
+
+[[outputs]]
+id = "XyWvfA21alzIkmBWomQ7Y"
+uri = "file://attached_assets/stock_images/svc_depilacion-laser-tri-diodo.jpg"
+type = "image"
+title = "professional laser hair removal device beauty clinic"

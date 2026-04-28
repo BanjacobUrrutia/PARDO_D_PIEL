@@ -11,6 +11,15 @@ const fadeInUp = {
   visible: { opacity: 1, y: 0, transition: { duration: 0.8, ease: [0.22, 1, 0.36, 1] } }
 };
 
+// Service id → image extension map. PNGs are AI-generated, JPGs are stock photography.
+const PNG_SERVICES = new Set([
+  "facial-anti-age", "facial-control-acne", "facial-despigmentante", "facial-glow",
+  "facial-oxigenante", "facial-sensitive", "higiene-facial-esencial", "hollywood-peel",
+  "limpieza-facial-plus", "microdermoabrasion",
+]);
+const getServiceImage = (id: string) =>
+  `/images/services/${id}.${PNG_SERVICES.has(id) ? "png" : "jpg"}`;
+
 const staggerContainer = {
   hidden: { opacity: 0 },
   visible: {
@@ -286,6 +295,25 @@ export default function Home() {
                         </div>
                       </AccordionTrigger>
                       <AccordionContent className="px-2 pb-8 pt-2">
+                        <div className="mb-8 -mx-2 md:-mx-6 overflow-hidden">
+                          <div className="relative aspect-[16/7] overflow-hidden">
+                            <img
+                              src={getServiceImage(service.id)}
+                              alt={service.name}
+                              className="w-full h-full object-cover transition-transform duration-1000 hover:scale-[1.04]"
+                              loading="lazy"
+                            />
+                            <div className="absolute inset-0 bg-gradient-to-t from-primary/40 via-primary/5 to-transparent pointer-events-none"></div>
+                            <div className="absolute bottom-0 left-0 right-0 p-6 md:p-8">
+                              <span className="text-[10px] tracking-[0.3em] uppercase text-white/80 font-medium block mb-2">
+                                Ritual {String(sIdx + 1).padStart(2, '0')}
+                              </span>
+                              <h4 className="text-xl md:text-2xl font-serif italic text-white/95 leading-tight max-w-xl">
+                                {service.tagline}
+                              </h4>
+                            </div>
+                          </div>
+                        </div>
                         <div className="grid md:grid-cols-12 gap-8 md:gap-12">
                           <div className="md:col-span-7 space-y-6">
                             <div className="space-y-4 text-foreground/80 font-light leading-relaxed">
