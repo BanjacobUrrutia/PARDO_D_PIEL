@@ -24,7 +24,7 @@ export const categories: Category[] = [
     name: "Tratamientos Faciales",
     subtitle:
       "Cuidado especializado para una piel sana, luminosa y equilibrada.",
-    image: "/images/category-faciales.png",
+    image: "/images/category-faciales.jpg",
     services: [
       {
         id: "higiene-facial-esencial",
@@ -224,7 +224,7 @@ export const categories: Category[] = [
     id: "corporales",
     name: "Tratamientos Corporales",
     subtitle: "Escultura, firmeza y bienestar para todo el cuerpo.",
-    image: "/images/category-corporales.png",
+    image: "/images/category-corporales.jpg",
     services: [
       {
         id: "radiofrecuencia-corporal",
@@ -402,7 +402,7 @@ export const categories: Category[] = [
     id: "masajes",
     name: "Masajes Terapéuticos",
     subtitle: "Bienestar, equilibrio y restauración profunda.",
-    image: "/images/category-masajes.png",
+    image: "/images/category-masajes.jpg",
     services: [
       {
         id: "masaje-relajante-cuerpo-completo",
@@ -449,7 +449,7 @@ export const categories: Category[] = [
     id: "alta-especialidad",
     name: "Procedimientos de Alta Especialidad",
     subtitle: "Precisión y resultados.",
-    image: "/images/category-alta-especialidad.png",
+    image: "/images/category-alta-especialidad.jpg",
     services: [
       {
         id: "retiro-verrugas",

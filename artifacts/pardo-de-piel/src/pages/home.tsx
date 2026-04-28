@@ -11,14 +11,8 @@ const fadeInUp = {
   visible: { opacity: 1, y: 0, transition: { duration: 0.8, ease: [0.22, 1, 0.36, 1] } }
 };
 
-// Service id → image extension map. PNGs are AI-generated, JPGs are stock photography.
-const PNG_SERVICES = new Set([
-  "facial-anti-age", "facial-control-acne", "facial-despigmentante", "facial-glow",
-  "facial-oxigenante", "facial-sensitive", "higiene-facial-esencial", "hollywood-peel",
-  "limpieza-facial-plus", "microdermoabrasion",
-]);
-const getServiceImage = (id: string) =>
-  `/images/services/${id}.${PNG_SERVICES.has(id) ? "png" : "jpg"}`;
+// All service images are stored as optimized .jpg
+const getServiceImage = (id: string) => `/images/services/${id}.jpg`;
 
 // WhatsApp contact details
 const WHATSAPP_NUMBER = "528180883683";
@@ -207,7 +201,7 @@ export default function Home() {
                 <div className="relative aspect-[4/5] overflow-hidden">
                   <div className="absolute -top-3 -left-3 right-6 bottom-6 border border-secondary/40 z-0"></div>
                   <img
-                    src="/images/hero.png"
+                    src="/images/hero.jpg"
                     alt="Ritual de cuidado facial Pardo de Piel"
                     className="relative z-10 w-full h-full object-cover shadow-2xl"
                   />
