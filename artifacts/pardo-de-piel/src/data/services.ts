@@ -14,6 +14,7 @@ export type Category = {
   id: string;
   name: string;
   subtitle: string;
+  image?: string;
   services: Service[];
 };
 
@@ -23,6 +24,7 @@ export const categories: Category[] = [
     name: "Tratamientos Faciales",
     subtitle:
       "Cuidado especializado para una piel sana, luminosa y equilibrada.",
+    image: "/images/category-faciales.png",
     services: [
       {
         id: "higiene-facial-esencial",
@@ -222,6 +224,7 @@ export const categories: Category[] = [
     id: "corporales",
     name: "Tratamientos Corporales",
     subtitle: "Escultura, firmeza y bienestar para todo el cuerpo.",
+    image: "/images/category-corporales.png",
     services: [
       {
         id: "radiofrecuencia-corporal",
@@ -399,6 +402,7 @@ export const categories: Category[] = [
     id: "masajes",
     name: "Masajes Terapéuticos",
     subtitle: "Bienestar, equilibrio y restauración profunda.",
+    image: "/images/category-masajes.png",
     services: [
       {
         id: "masaje-relajante-cuerpo-completo",
@@ -445,6 +449,7 @@ export const categories: Category[] = [
     id: "alta-especialidad",
     name: "Procedimientos de Alta Especialidad",
     subtitle: "Precisión y resultados.",
+    image: "/images/category-alta-especialidad.png",
     services: [
       {
         id: "retiro-verrugas",

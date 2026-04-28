@@ -127,40 +127,97 @@ export default function Home() {
 
       <main className="flex-1 pt-24 md:pt-32">
         {/* HERO */}
-        <section className="relative py-20 md:py-32 px-6 lg:min-h-[80vh] flex items-center justify-center">
+        <section className="relative py-16 md:py-24 px-6 lg:min-h-[85vh] flex items-center">
           <div className="absolute inset-0 z-0 opacity-40 bg-[radial-gradient(ellipse_at_top_right,_var(--tw-gradient-stops))] from-secondary/10 via-background to-background pointer-events-none"></div>
-          
-          <motion.div 
-            initial="hidden"
-            animate="visible"
-            variants={staggerContainer}
-            className="container max-w-4xl mx-auto text-center relative z-10"
-          >
-            <motion.h1 
-              variants={fadeInUp}
-              className="text-5xl md:text-7xl lg:text-8xl font-serif text-primary leading-tight tracking-tight mb-6"
-            >
-              Ciencia estética <br/>
-              <span className="italic text-secondary font-light">al servicio de tu bienestar.</span>
-            </motion.h1>
-            
-            <motion.p 
-              variants={fadeInUp}
-              className="text-lg md:text-xl text-foreground/80 max-w-2xl mx-auto leading-relaxed mb-12 font-light"
-            >
-              Cuidado especializado para una piel sana, luminosa y equilibrada. 
-              Nuestros protocolos fusionan precisión científica con una profunda experiencia sensorial.
-            </motion.p>
-            
-            <motion.div variants={fadeInUp} className="flex flex-col sm:flex-row items-center justify-center gap-6">
-              <Button 
-                onClick={() => scrollToSection(categories[0].id)}
-                className="bg-primary text-white hover:bg-secondary rounded-none tracking-widest text-xs uppercase px-8 py-6 h-auto w-full sm:w-auto"
+
+          <div className="container max-w-7xl mx-auto relative z-10">
+            <div className="grid lg:grid-cols-12 gap-12 lg:gap-16 items-center">
+              <motion.div
+                initial="hidden"
+                animate="visible"
+                variants={staggerContainer}
+                className="lg:col-span-7 text-center lg:text-left order-2 lg:order-1"
               >
-                Descubrir Menú
-              </Button>
-            </motion.div>
-          </motion.div>
+                <motion.span
+                  variants={fadeInUp}
+                  className="text-secondary text-xs tracking-[0.3em] uppercase font-medium mb-6 block"
+                >
+                  Menú de Servicios · Edición 2026
+                </motion.span>
+
+                <motion.h1
+                  variants={fadeInUp}
+                  className="text-5xl md:text-6xl lg:text-7xl font-serif text-primary leading-[1.05] tracking-tight mb-8"
+                >
+                  Ciencia estética{" "}
+                  <span className="italic text-secondary font-light">al servicio de tu bienestar.</span>
+                </motion.h1>
+
+                <motion.p
+                  variants={fadeInUp}
+                  className="text-lg md:text-xl text-foreground/80 max-w-xl mx-auto lg:mx-0 leading-relaxed mb-12 font-light"
+                >
+                  Cuidado especializado para una piel sana, luminosa y equilibrada.
+                  Nuestros protocolos fusionan precisión científica con una profunda experiencia sensorial.
+                </motion.p>
+
+                <motion.div variants={fadeInUp} className="flex flex-col sm:flex-row items-center lg:items-start justify-center lg:justify-start gap-6">
+                  <Button
+                    onClick={() => scrollToSection(categories[0].id)}
+                    className="bg-primary text-white hover:bg-secondary rounded-none tracking-widest text-xs uppercase px-8 py-6 h-auto w-full sm:w-auto"
+                  >
+                    Descubrir Menú
+                  </Button>
+                  <button
+                    onClick={() => scrollToSection(categories[0].id)}
+                    className="text-sm tracking-widest uppercase text-primary/70 hover:text-secondary transition-colors flex items-center gap-2"
+                  >
+                    33 Rituales <ArrowRight size={14} />
+                  </button>
+                </motion.div>
+              </motion.div>
+
+              <motion.div
+                initial={{ opacity: 0, scale: 1.05 }}
+                animate={{ opacity: 1, scale: 1 }}
+                transition={{ duration: 1.2, ease: [0.22, 1, 0.36, 1] }}
+                className="lg:col-span-5 order-1 lg:order-2 relative"
+              >
+                <div className="relative aspect-[4/5] overflow-hidden">
+                  <div className="absolute -top-3 -left-3 right-6 bottom-6 border border-secondary/40 z-0"></div>
+                  <img
+                    src="/images/hero.png"
+                    alt="Ritual de cuidado facial Pardo de Piel"
+                    className="relative z-10 w-full h-full object-cover shadow-2xl"
+                  />
+                  <div className="absolute inset-0 z-20 bg-gradient-to-t from-primary/30 via-transparent to-transparent pointer-events-none"></div>
+                </div>
+              </motion.div>
+            </div>
+          </div>
+        </section>
+
+        {/* INTRO STRIP */}
+        <section className="border-y border-border/50 py-12 px-6 bg-card/30">
+          <div className="container max-w-6xl mx-auto grid grid-cols-2 md:grid-cols-4 gap-8 text-center">
+            {[
+              { num: "33", label: "Rituales únicos" },
+              { num: "04", label: "Colecciones" },
+              { num: "01", label: "Visión holística" },
+              { num: "∞", label: "Bienestar" },
+            ].map((stat, i) => (
+              <motion.div
+                key={i}
+                initial={{ opacity: 0, y: 20 }}
+                whileInView={{ opacity: 1, y: 0 }}
+                viewport={{ once: true }}
+                transition={{ duration: 0.6, delay: i * 0.1 }}
+              >
+                <div className="text-3xl md:text-4xl font-serif text-secondary mb-2">{stat.num}</div>
+                <div className="text-[11px] tracking-widest uppercase text-foreground/60 font-medium">{stat.label}</div>
+              </motion.div>
+            ))}
+          </div>
         </section>
 
         {/* MENU / CATEGORIES */}
@@ -175,16 +232,39 @@ export default function Home() {
               variants={staggerContainer}
               className={`pt-24 ${idx !== 0 ? 'mt-12 border-t border-border/60' : ''}`}
             >
-              <motion.div variants={fadeInUp} className="mb-16 text-center md:text-left">
-                <span className="text-secondary text-sm tracking-[0.2em] uppercase font-medium mb-3 block">
-                  Colección {String(idx + 1).padStart(2, '0')}
-                </span>
-                <h2 className="text-4xl md:text-5xl font-serif text-primary mb-4">
-                  {category.name}
-                </h2>
-                <p className="text-foreground/70 text-lg max-w-2xl font-light">
-                  {category.subtitle}
-                </p>
+              <motion.div variants={fadeInUp} className="mb-12">
+                <div className="grid md:grid-cols-12 gap-8 md:gap-12 items-end">
+                  <div className={`md:col-span-7 text-center md:text-left ${idx % 2 === 1 ? 'md:order-2' : ''}`}>
+                    <span className="text-secondary text-sm tracking-[0.2em] uppercase font-medium mb-3 block">
+                      Colección {String(idx + 1).padStart(2, '0')}
+                    </span>
+                    <h2 className="text-4xl md:text-5xl lg:text-6xl font-serif text-primary mb-4 leading-tight">
+                      {category.name}
+                    </h2>
+                    <p className="text-foreground/70 text-lg max-w-2xl mx-auto md:mx-0 font-light">
+                      {category.subtitle}
+                    </p>
+                    <div className="mt-6 flex items-center gap-3 justify-center md:justify-start">
+                      <span className="h-px w-12 bg-secondary/60"></span>
+                      <span className="text-xs uppercase tracking-widest text-foreground/50 font-medium">
+                        {category.services.length} {category.services.length === 1 ? 'Ritual' : 'Rituales'}
+                      </span>
+                    </div>
+                  </div>
+                  {category.image && (
+                    <div className={`md:col-span-5 ${idx % 2 === 1 ? 'md:order-1' : ''}`}>
+                      <div className="relative aspect-[4/3] overflow-hidden">
+                        <img
+                          src={category.image}
+                          alt={category.name}
+                          className="w-full h-full object-cover transition-transform duration-700 hover:scale-105"
+                          loading="lazy"
+                        />
+                        <div className="absolute inset-0 bg-gradient-to-t from-primary/20 via-transparent to-transparent pointer-events-none"></div>
+                      </div>
+                    </div>
+                  )}
+                </div>
               </motion.div>
 
               <motion.div variants={fadeInUp} className="bg-card border border-card-border shadow-sm p-4 md:p-8">

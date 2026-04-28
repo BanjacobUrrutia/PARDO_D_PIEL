@@ -1,0 +1,32 @@
+uploads = []
+outputs = []
+
+[[generated]]
+id = "sGehxk-B04SikMwBebKP5"
+uri = "file://artifacts/pardo-de-piel/public/images/hero.png"
+type = "image"
+title = "generated_image"
+
+[[generated]]
+id = "MB26JNamx2Z_UyelLerBa"
+uri = "file://artifacts/pardo-de-piel/public/images/category-faciales.png"
+type = "image"
+title = "generated_image"
+
+[[generated]]
+id = "hjEd8Z0Huf4hWGfi4ebSi"
+uri = "file://artifacts/pardo-de-piel/public/images/category-corporales.png"
+type = "image"
+title = "generated_image"
+
+[[generated]]
+id = "BSG6XEm-afGuU6NPd0APJ"
+uri = "file://artifacts/pardo-de-piel/public/images/category-masajes.png"
+type = "image"
+title = "generated_image"
+
+[[generated]]
+id = "l2Vn907aujZyKWynXpWkc"
+uri = "file://artifacts/pardo-de-piel/public/images/category-alta-especialidad.png"
+type = "image"
+title = "generated_image"
